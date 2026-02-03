@@ -1,0 +1,69 @@
+[
+    {
+        "round": 1,
+        "q": "In which country would you find the ancient city of Petra?",
+        "a": "Egypt",
+        "b": "Jordan",
+        "c": "Syria",
+        "d": "Israel",
+        "correct": "b"
+    },
+    {
+        "round": 2,
+        "q": "Who directed the 1994 film 'Pulp Fiction?'",
+        "a": "Steven Spielberg",
+        "b": "Martin Scorsese",
+        "c": "Quentin Tarantino",
+        "d": "James Cameron",
+        "correct": "c"
+    },
+    {
+        "round": 3,
+        "q": "'The Starry Night' is a famous painting by which artist?",
+        "a": "Claude Monet",
+        "b": "Pablo Picasso",
+        "c": "Vincent van Gogh",
+        "d": "Leonardo da Vinci",
+        "correct": "c"
+    },
+    {
+        "round": 4,
+        "q": "How many U.S. states begin with the letter 'M'?",
+        "a": "6",
+        "b": "7",
+        "c": "8",
+        "d": "9",
+        "correct": "c"
+    },
+    {
+        "round": 5,
+        "q": "What is the chemical symbol for gold?",
+        "a": "Ag",
+        "b": "Au",
+        "c": "Fe",
+        "correct": "b"
+    },
+    {
+        "round": 6,
+        "q": "In which year did the Chernobyl disaster occur?",
+        "a": "1984",
+        "b": "1986",
+        "c": "1989",
+        "correct": "b"
+    },
+    {
+        "round": 7,
+        "q": "Which of these classic novels was written by Aldous Huxley?",
+        "a": "1984",
+        "b": "Brave New World",
+        "c": "Fahrenheit 451",
+        "correct": "b"
+    },
+    {
+        "round": 8,
+        "q": "Did the first successful human heart transplant happen before or after the first moon landing?",
+        "a": "Before",
+        "b": "After",
+        "correct": "a"
+    }
+]
